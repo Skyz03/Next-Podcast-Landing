@@ -28,7 +28,7 @@ export default function MainLayout() {
   return (
     <div className="relative min-h-screen min-w-full">
       <div
-        className={`relative z-10 bg-gray-900 p-8 text-center font-chivo text-white md:h-full md:w-[65%] md:text-left`}
+        className={`relative z-10 p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left`}
         style={
           isMobile
             ? {
@@ -40,9 +40,9 @@ export default function MainLayout() {
         }
       >
         {/* Black overlay for opacity */}
-        <div className="absolute inset-0 z-0 bg-secondary-darkest opacity-80"></div>
+        <div className="absolute inset-0 z-0 bg-secondary-darkest opacity-80 md:hidden"></div>
 
-        <div className="relative z-10 flex flex-col gap-10 md:absolute md:left-0 md:top-0 md:bg-red">
+        <div className="absolute z-10 flex flex-col gap-10 md:absolute md:left-0 md:top-1/3 md:bg-secondary-darkest md:p-8">
           <Logo isMobile={false} />
           <Content />
 
