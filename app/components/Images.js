@@ -1,10 +1,17 @@
+// components/Images.js
 import Image from "next/image";
 
-export default function Images() {
+export default function Images({ isMobile }) {
   return (
-    <div className="flex space-x-2 sm:space-x-4 md:space-x-6 flex-wrap justify-center md:justify-start">
+    <div
+      className={`flex flex-wrap justify-center md:justify-start ${
+        isMobile
+          ? "space-x-2 sm:space-x-4 md:hidden"
+          : "hidden md:flex md:gap-10"
+      }`}
+    >
       <Image
-        className="w-14 sm:w-16 md:w-20 lg:w-24 xl:w-28"
+        className="w-14 sm:w-16 md:w-auto "
         src="/spotify.svg"
         width={55}
         height={55}
@@ -12,7 +19,7 @@ export default function Images() {
       />
 
       <Image
-        className="w-14 sm:w-16 md:w-20 lg:w-24 xl:w-28"
+        className="w-14 sm:w-16 md:w-auto "
         src="/apple-podcast.svg"
         width={55}
         height={55}
@@ -20,15 +27,15 @@ export default function Images() {
       />
 
       <Image
-        className="w-14 sm:w-16 md:w-20 lg:w-24 xl:w-28"
+        className="w-14 sm:w-16 md:w-auto "
         src="/google-podcasts.svg"
-        width={55}
+        width={150}
         height={55}
         alt="Google Podcasts"
       />
 
       <Image
-        className="w-14 sm:w-16 md:w-20 lg:w-24 xl:w-28"
+        className="w-14 sm:w-16 md:w-auto"
         src="/pocket-casts.svg"
         width={55}
         height={55}
