@@ -6,7 +6,7 @@ import Logo from "./components/Logo";
 export default function MainLayout() {
   return (
     <div
-      className="relative p-8  text-center bg-gray-900 text-white font-chivo bg-cover bg-center"
+      className="relative p-8  text-center md:text-left bg-gray-900 text-white font-chivo bg-cover bg-center"
       style={{ backgroundImage: 'url("/image-host-m.jpg")' }}
     >
       {/* Black overlay for opacity */}

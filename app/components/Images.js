@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Images() {
   return (
-    <div className="flex space-x-2 sm:space-x-4 md:space-x-6 flex-wrap justify-center">
+    <div className="flex space-x-2 sm:space-x-4 md:space-x-6 flex-wrap justify-center md:justify-start">
       <Image
         className="w-14 sm:w-16 md:w-20 lg:w-24 xl:w-28"
         src="/spotify.svg"
