@@ -1,5 +1,6 @@
 import Content from "./components/Content";
 import Form from "./components/Form";
+import Images from "./components/Images";
 import Logo from "./components/Logo";
 
 export default function TypographyExample() {
@@ -20,6 +21,7 @@ export default function TypographyExample() {
       </p> */}
       <Logo />
       <Content />
+      <Images />
       <Form />
     </div>
   );
