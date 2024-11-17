@@ -1,0 +1,15 @@
+export default function Content() {
+  return (
+    <div>
+      <h1 className="text-preset-1 font-light uppercase text-primary">
+        Publish Your Podcasts
+      </h1>
+      <h1 className="text-preset-1 font-light uppercase">Everywhere</h1>
+      <p className="text-preset-3 font-bold mt-8">
+        Upload your audio to Pod with a single click. We’ll then distribute your
+        podcast to Spotify, Apple Podcasts, Google Podcasts, Pocket Casts and
+        more!
+      </p>
+    </div>
+  );
+}
