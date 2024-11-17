@@ -5,7 +5,7 @@ import Logo from "./components/Logo";
 
 export default function TypographyExample() {
   return (
-    <div className="p-8 bg-gray-900 text-white font-chivo">
+    <div className="p-8 flex flex-col gap-10 text-center bg-gray-900 text-white font-chivo">
       {/* <h1 className="text-preset-1 font-light uppercase">
         Pellentesque Aliquet Nibh Nec Urna. In Nisi Neque, Aliquet Vel.
       </h1>
