@@ -23,7 +23,7 @@ export default function Form() {
         </div>
 
         {/* Button */}
-        <div className="mt-4 md:mt-0 md:ml-4">
+        <div className="mt-4 md:mt-0 md:ml-4 w-full md:w-auto">
           <Button disabled={!!error} />
         </div>
       </div>
