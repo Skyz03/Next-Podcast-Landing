@@ -8,8 +8,8 @@ export default function Form() {
   const [error, setError] = useState("");
 
   return (
-    <div className="flex flex-col w-full items-center justify-center md:justify-start px-4">
-      <div className="flex flex-col md:flex-row w-full md:w-4/5 items-start ">
+    <div className="flex flex-col w-full items-center justify-center md:justify-start px-4 md:px-0">
+      <div className="flex flex-col md:flex-row w-full md:w-full items-start ">
         <div className="flex flex-col w-full">
           <Email
             email={email}
@@ -23,7 +23,7 @@ export default function Form() {
         </div>
 
         {/* Button */}
-        <div className="mt-4 md:mt-0 md:ml-4 w-full md:w-auto">
+        <div className="mt-4 md:mt-0 md:ml-0 w-full md:w-auto">
           <Button disabled={!!error} />
         </div>
       </div>
