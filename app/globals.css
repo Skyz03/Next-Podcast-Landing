@@ -19,3 +19,7 @@ body {
     --foreground: #ededed;
   }
 }
+
+.btn-primary {
+  @apply bg-primary text-black p-4 rounded-full text-center hover:bg-[#a9f2d7] hover:cursor-pointer;
+}

@@ -1,3 +1,5 @@
+import Form from "./components/Form";
+
 export default function TypographyExample() {
   return (
     <div className="p-8 bg-gray-900 text-white font-chivo">
@@ -17,6 +19,7 @@ export default function TypographyExample() {
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. In nisi neque,
         aliquet vel, dapibus id, mattis vel, nisi.
       </p>
+      <Form />
     </div>
   );
 }
