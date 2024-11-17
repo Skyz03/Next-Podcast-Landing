@@ -15,7 +15,11 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={chivo.className}>{children}</body>
+      <body
+        className={`${chivo.className} bg-secondary-darkest text-white w-full min-h-screen`}
+      >
+        {children}
+      </body>
     </html>
   );
 }
