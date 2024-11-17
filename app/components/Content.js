@@ -5,7 +5,7 @@ export default function Content() {
         Publish Your Podcasts
       </h1>
       <h1 className="text-preset-1 font-light uppercase">Everywhere</h1>
-      <p className="text-preset-2 font-normal mt-8">
+      <p className="mt-8 text-preset-2 font-normal">
         Upload your audio to Pod with a single click. We’ll then distribute your
         podcast to Spotify, Apple Podcasts, Google Podcasts, Pocket Casts and
         more!

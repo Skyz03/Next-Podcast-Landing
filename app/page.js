@@ -1,10 +1,10 @@
-"use client";
-import { useEffect, useState } from "react";
-import Content from "./components/Content";
-import Form from "./components/Form";
-import Images from "./components/Images";
-import Logo from "./components/Logo";
-import Image from "next/image";
+'use client';
+import { useEffect, useState } from 'react';
+import Content from './components/Content';
+import Form from './components/Form';
+import Images from './components/Images';
+import Logo from './components/Logo';
+import Image from 'next/image';
 
 export default function MainLayout() {
   const [isMobile, setIsMobile] = useState(false);
@@ -19,31 +19,31 @@ export default function MainLayout() {
     handleResize();
 
     // Add event listener for window resize
-    window.addEventListener("resize", handleResize);
+    window.addEventListener('resize', handleResize);
 
     // Cleanup the event listener on component unmount
-    return () => window.removeEventListener("resize", handleResize);
+    return () => window.removeEventListener('resize', handleResize);
   }, []);
 
   return (
-    <div className="relative">
+    <div className="relative min-h-screen min-w-full">
       <div
-        className={`relative  p-8 text-center md:text-left w-full text-white font-chivo bg-gray-900 md:w-[65%] z-10`}
+        className={`relative z-10 bg-gray-900 p-8 text-center font-chivo text-white md:h-full md:w-[65%] md:text-left`}
         style={
           isMobile
             ? {
                 backgroundImage: `url('/image-host-m.jpg')`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
               }
             : {}
         }
       >
         {/* Black overlay for opacity */}
-        <div className="absolute inset-0 bg-secondary-darkest opacity-80 z-0"></div>
+        <div className="absolute inset-0 z-0 bg-secondary-darkest opacity-80"></div>
 
-        <div className="flex flex-col gap-10 relative z-10">
-          <Logo />
+        <div className="relative z-10 flex flex-col gap-10 md:absolute md:left-0 md:top-0 md:bg-red">
+          <Logo isMobile={false} />
           <Content />
 
           {/* Images visible only on mobile screens */}
@@ -57,7 +57,7 @@ export default function MainLayout() {
       </div>
 
       <Image
-        className="hidden md:block absolute right-0 top-0"
+        className="absolute right-0 top-0 hidden md:block"
         src="/image-host-m.jpg"
         width={500}
         height={500}

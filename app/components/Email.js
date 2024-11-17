@@ -1,5 +1,5 @@
-"use client";
-import { useState } from "react";
+'use client';
+import { useState } from 'react';
 
 export default function Email({ email, setEmail, error, setError }) {
   const validateEmail = (value) => {
@@ -14,19 +14,19 @@ export default function Email({ email, setEmail, error, setError }) {
 
     // Validate email using regex pattern
     if (!validateEmail(value)) {
-      setError("Oops! Please check your email");
+      setError('Oops! Please check your email');
     } else {
-      setError("");
+      setError('');
     }
   };
 
   return (
     <div className="w-full">
       <input
-        className={`rounded-full w-full p-4 transition-all duration-300 outline-none ${
+        className={`w-full rounded-full p-4 outline-none transition-all duration-300 ${
           error
-            ? "border-2 border-red bg-secondary-darkest text-white"
-            : "border-2 border-transparent bg-secondary-dark text-white"
+            ? 'border-2 border-red bg-secondary-darkest text-white'
+            : 'border-2 border-transparent bg-secondary-dark text-white'
         }`}
         type="email"
         name="email"
@@ -35,7 +35,7 @@ export default function Email({ email, setEmail, error, setError }) {
         value={email}
         onChange={handleChange}
         aria-invalid={!!error}
-        aria-describedby={error ? "email-error" : undefined}
+        aria-describedby={error ? 'email-error' : undefined}
       />
     </div>
   );
