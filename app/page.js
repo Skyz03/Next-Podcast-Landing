@@ -10,7 +10,7 @@ export default function MainLayout() {
       style={{ backgroundImage: 'url("/image-host-m.jpg")' }}
     >
       {/* Black overlay for opacity */}
-      <div className="absolute inset-0 bg-secondary-darkest opacity-50 z-0"></div>
+      <div className="absolute inset-0 bg-secondary-darkest opacity-80 z-0"></div>
 
       {/* Content goes here */}
       <div className="flex flex-col gap-10 relative z-10">
