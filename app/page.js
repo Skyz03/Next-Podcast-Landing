@@ -26,7 +26,7 @@ export default function MainLayout() {
   }, []);
 
   return (
-    <div className="relative min-h-screen min-w-full">
+    <div className="relative min-h-screen min-w-full overflow-hidden">
       <div
         className={`relative z-10 min-h-screen p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left xl:w-[50%]`}
         style={
@@ -63,7 +63,7 @@ export default function MainLayout() {
         src="/image-host-m.jpg"
         width={500}
         height={500}
-        alt="host"
+        alt="host-tablet"
       />
 
       <Image
@@ -71,6 +71,13 @@ export default function MainLayout() {
         src="/image-host.jpg"
         width={1000}
         height={500}
+        alt="host-desktop"
+      />
+      <Image
+        className="absolute right-0 hidden md:-right-[10%] md:bottom-[5%] md:block xl:bottom-[10%] xl:right-0 xl:block"
+        src="/bg-pattern-dots.svg"
+        width={200}
+        height={100}
         alt="host"
       />
     </div>
