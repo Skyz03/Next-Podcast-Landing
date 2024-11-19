@@ -28,7 +28,7 @@ export default function MainLayout() {
   return (
     <div className="relative min-h-screen min-w-full">
       <div
-        className={`relative z-10 min-h-screen p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left`}
+        className={`relative z-10 min-h-screen p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left xl:w-[50%]`}
         style={
           isMobile
             ? {
@@ -44,7 +44,7 @@ export default function MainLayout() {
 
         <Logo className="mt-5" isMobile={true} />
 
-        <div className="absolute z-10 flex flex-col gap-10 md:absolute md:left-0 md:top-1/3 md:bg-secondary-darkest md:p-8">
+        <div className="absolute z-10 flex flex-col gap-10 md:absolute md:left-0 md:top-1/3 md:bg-secondary-darkest md:p-8 xl:px-20">
           <Logo isMobile={false} />
           <Content />
 
@@ -59,9 +59,17 @@ export default function MainLayout() {
       </div>
 
       <Image
-        className="absolute right-0 top-0 hidden md:block"
+        className="absolute right-0 top-0 hidden md:block xl:hidden"
         src="/image-host-m.jpg"
         width={500}
+        height={500}
+        alt="host"
+      />
+
+      <Image
+        className="absolute right-0 top-[10%] hidden md:hidden xl:block"
+        src="/image-host.jpg"
+        width={1000}
         height={500}
         alt="host"
       />
