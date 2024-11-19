@@ -28,7 +28,7 @@ export default function MainLayout() {
   return (
     <div className="relative min-h-screen min-w-full">
       <div
-        className={`relative z-10 p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left`}
+        className={`relative z-10 min-h-screen p-8 text-center font-chivo text-white md:min-h-screen md:w-[80%] md:text-left`}
         style={
           isMobile
             ? {
